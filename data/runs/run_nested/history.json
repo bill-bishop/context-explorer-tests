@@ -1,0 +1,84 @@
+{
+  "turns": [
+    [
+      {
+        "type": "user",
+        "content": "u0 L1\nu0 L2\nu0 L3"
+      },
+      {
+        "type": "assistant",
+        "content": "a0 L1\na0 L2\na0 L3\na0 L4"
+      }
+    ],
+    [
+      {
+        "type": "user",
+        "content": "u1 single"
+      },
+      {
+        "type": "assistant",
+        "content": "a1 L1\na1 L2\na1 L3\na1 L4"
+      }
+    ],
+    [
+      {
+        "type": "user",
+        "content": "u2 L1\nu2 L2\nu2 L3"
+      },
+      {
+        "type": "assistant",
+        "content": "a2 L1\na2 L2\na2 L3\na2 L4"
+      }
+    ],
+    [
+      {
+        "type": "user",
+        "content": "u3 single"
+      },
+      {
+        "type": "assistant",
+        "content": "a3 L1\na3 L2\na3 L3\na3 L4"
+      }
+    ],
+    [
+      {
+        "type": "user",
+        "content": "u4 L1\nu4 L2\nu4 L3"
+      },
+      {
+        "type": "assistant",
+        "content": "a4 L1\na4 L2\na4 L3\na4 L4"
+      }
+    ],
+    [
+      {
+        "type": "user",
+        "content": "u5 single"
+      },
+      {
+        "type": "assistant",
+        "content": "a5 L1\na5 L2\na5 L3\na5 L4"
+      }
+    ],
+    [
+      {
+        "type": "user",
+        "content": "u6 L1\nu6 L2\nu6 L3"
+      },
+      {
+        "type": "assistant",
+        "content": "a6 L1\na6 L2\na6 L3\na6 L4"
+      }
+    ],
+    [
+      {
+        "type": "user",
+        "content": "u7 single"
+      },
+      {
+        "type": "assistant",
+        "content": "a7 L1\na7 L2\na7 L3\na7 L4"
+      }
+    ]
+  ]
+}

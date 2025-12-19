@@ -1,0 +1,75 @@
+{
+  "turns": [
+    [
+      {
+        "type": "user",
+        "content": "toolrun u0 L1\ntoolrun u0 L2\ntoolrun u0 L3"
+      },
+      {
+        "type": "assistant",
+        "content": "toolrun a0 L1\ntoolrun a0 L2\ntoolrun a0 L3"
+      }
+    ],
+    [
+      {
+        "type": "user",
+        "content": "toolrun u1 single"
+      },
+      {
+        "type": "assistant",
+        "content": {
+          "tool_call": {
+            "name": "expand",
+            "arguments": {
+              "idx": "IDX-3"
+            }
+          }
+        }
+      },
+      {
+        "type": "developer",
+        "content": {
+          "tool_output": {
+            "name": "expand",
+            "status": "ok"
+          }
+        }
+      },
+      {
+        "type": "assistant",
+        "content": "toolrun a1 L1\ntoolrun a1 L2\ntoolrun a1 L3\ntoolrun a1 L4"
+      }
+    ],
+    [
+      {
+        "type": "user",
+        "content": "toolrun u2 L1\ntoolrun u2 L2\ntoolrun u2 L3"
+      },
+      {
+        "type": "assistant",
+        "content": {
+          "tool_call": {
+            "name": "expand",
+            "arguments": {
+              "idx": "IDX-999"
+            }
+          }
+        }
+      },
+      {
+        "type": "developer",
+        "content": {
+          "tool_output": {
+            "name": "expand",
+            "status": "error",
+            "error": "Unknown idx"
+          }
+        }
+      },
+      {
+        "type": "assistant",
+        "content": "toolrun a2 L1\ntoolrun a2 L2\ntoolrun a2 L3\ntoolrun a2 L4"
+      }
+    ]
+  ]
+}

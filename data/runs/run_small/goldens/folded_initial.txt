@@ -1,0 +1,12 @@
+=========
+# Chat history:
+
+[ ... 1 turns omitted, `expand(IDX-1)` to View ... ]
+
+## Previous Turn #2:
+User: u1 single
+Assistant: a1 line1 [ ... 2 lines omitted, `expand(IDX-2)` to View ... ] a1 line4
+
+Current Turn:
+User: Hello
+=========

@@ -1,0 +1,40 @@
+=========
+# Chat history:
+
+## Turn #1:
+User: u0 L1
+u0 L2
+u0 L3
+Assistant: a0 L1 [ ... 2 lines omitted, `expand(IDX-1)` to View ... ] a0 L4
+
+## Turn #2:
+User: u1 single
+Assistant: a1 L1 [ ... 2 lines omitted, `expand(IDX-2)` to View ... ] a1 L4
+
+## Turn #3:
+User: u2 L1 [ ... 1 lines omitted, `expand(IDX-3)` to View ... ] u2 L3
+Assistant: a2 L1 [ ... 2 lines omitted, `expand(IDX-4)` to View ... ] a2 L4
+
+## Turn #4:
+User: u3 single
+Assistant: a3 L1 [ ... 2 lines omitted, `expand(IDX-5)` to View ... ] a3 L4
+
+## Turn #5:
+User: u4 L1 [ ... 1 lines omitted, `expand(IDX-6)` to View ... ] u4 L3
+Assistant: a4 L1 [ ... 2 lines omitted, `expand(IDX-7)` to View ... ] a4 L4
+
+## Turn #6:
+User: u5 single
+Assistant: a5 L1 [ ... 2 lines omitted, `expand(IDX-8)` to View ... ] a5 L4
+
+## Turn #7:
+User: u6 L1 [ ... 1 lines omitted, `expand(IDX-9)` to View ... ] u6 L3
+Assistant: a6 L1 [ ... 2 lines omitted, `expand(IDX-10)` to View ... ] a6 L4
+
+## Previous Turn #8:
+User: u7 single
+Assistant: a7 L1 [ ... 2 lines omitted, `expand(IDX-11)` to View ... ] a7 L4
+
+Current Turn:
+User: Hello
+=========

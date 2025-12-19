@@ -1,0 +1,28 @@
+{
+  "turns": [
+    [
+      {
+        "type": "system",
+        "content": "System prompt (optional)"
+      },
+      {
+        "type": "user",
+        "content": "u0 line1\nu0 line2\nu0 line3"
+      },
+      {
+        "type": "assistant",
+        "content": "a0 line1\na0 line2\na0 line3\na0 line4"
+      }
+    ],
+    [
+      {
+        "type": "user",
+        "content": "u1 single"
+      },
+      {
+        "type": "assistant",
+        "content": "a1 line1\na1 line2\na1 line3\na1 line4"
+      }
+    ]
+  ]
+}

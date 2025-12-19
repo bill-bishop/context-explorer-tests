@@ -1,0 +1,18 @@
+=========
+# Chat history:
+
+## Turn #1:
+User: toolrun u0 L1 [ ... 1 lines omitted, `expand(IDX-1)` to View ... ] toolrun u0 L3
+Assistant: toolrun a0 L1 [ ... 1 lines omitted, `expand(IDX-2)` to View ... ] toolrun a0 L3
+
+## Turn #2:
+User: toolrun u1 single
+Assistant: toolrun a1 L1 [ ... 2 lines omitted, `expand(IDX-3)` to View ... ] toolrun a1 L4
+
+## Previous Turn #3:
+User: toolrun u2 L1 [ ... 1 lines omitted, `expand(IDX-4)` to View ... ] toolrun u2 L3
+Assistant: toolrun a2 L1 [ ... 2 lines omitted, `expand(IDX-5)` to View ... ] toolrun a2 L4
+
+Current Turn:
+User: Hello
+=========
